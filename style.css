@@ -1,0 +1,119 @@
+:root {
+  --clr-orange-light: #ffab76; /* jersey accent highlight */
+  --clr-orange: #ff7b00; /* main orange */
+
+  --clr-orange-muted: #e66d00; /* softer orange for backgrounds */
+  --clr-orange-light-muted: #e69a5c; /* softer highlight */
+
+  --clr-gray: #303030; /* crow feathers (dark gray) */
+  --clr-soft-gray: #555555;
+  --clr-black: #141414; /* crow black / background */
+  --clr-white: #ffffff; /* text / contrast */
+
+  --fsize-regular: 1rem;
+  --fsize-medium: 2rem;
+
+  --fsize-large: 4rem;
+
+  --shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px;
+}
+
+body {
+  background-color: var(--clr-white);
+  min-height: 100vh;
+  display: grid;
+  font-family: "Inter";
+  color: var(--clr-white);
+}
+
+body::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 100%;
+  height: 20rem;
+  background-color: var(--clr-orange);
+  transform-origin: 0;
+  transform: skewY(-20deg);
+  box-shadow: var(--shadow);
+}
+/* Header Style */
+.hero__profile {
+  /* position: relative;
+  display: inline-block; */
+  display: inline-block;
+  margin: 2rem;
+}
+.hero__image-wrapper {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+.hero__profile img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.hero__name {
+  position: absolute;
+  bottom: 1rem;
+  left: 1rem;
+  color: var(--clr-white);
+  font-size: var(--fsize-large);
+  line-height: 1;
+}
+.hero__about {
+  display: grid;
+
+  color: var(--clr-black);
+}
+.hero__title {
+  text-align: center;
+  font-size: var(--fsize-medium);
+  margin: 1rem;
+}
+
+.hero__description {
+  text-align: justify;
+  color: var(--clr-light-gray);
+  margin: 1rem;
+}
+.hero__description .highlight {
+  font-weight: bold;
+  color: var(--clr-orange);
+}
+
+.hero__description .highlight-orange {
+  font-weight: bold;
+
+  background-color: var(--clr-orange);
+  color: var(--clr-white);
+}
+
+.hero__social {
+  display: flex;
+  gap: 1.2rem;
+  justify-content: center;
+  margin: 2rem;
+}
+.hero__social a {
+  display: inline-flex;
+  width: 32px;
+  height: 32px;
+}
+.hero__social svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* Card Style */
+.match-card {
+  width: 100%;
+  height: auto;
+  max-width: 25rem;
+  box-shadow: var(--shadow);
+  color: var(--clr-black);
+}
+
+/* Responsive  */
